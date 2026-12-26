@@ -1,0 +1,168 @@
+@font-face {
+  font-family: "Bownt Serif";
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src: url("./woff2/BowntSerif-Regular.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Bownt Serif";
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+  src: url("./woff2/BowntSerif-Medium.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Bownt Serif";
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+  src: url("./woff2/BowntSerif-SemiBold.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Bownt Serif";
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  src: url("./woff2/BowntSerif-Bold.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Bownt Serif";
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+  src: url("./woff2/BowntSerif-Italic.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Bownt Serif";
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+  src: url("./woff2/BowntSerif-MediumItalic.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Bownt Serif";
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+  src: url("./woff2/BowntSerif-SemiBoldItalic.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Bownt Serif";
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+  src: url("./woff2/BowntSerif-BoldItalic.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Bownt Sans";
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src: url("./woff2/BowntSans-Regular.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Bownt Sans";
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+  src: url("./woff2/BowntSans-Medium.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Bownt Sans";
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+  src: url("./woff2/BowntSans-SemiBold.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Bownt Sans";
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  src: url("./woff2/BowntSans-Bold.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Bownt Sans";
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+  src: url("./woff2/BowntSans-Italic.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Bownt Sans";
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+  src: url("./woff2/BowntSans-MediumItalic.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Bownt Sans";
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+  src: url("./woff2/BowntSans-SemiBoldItalic.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Bownt Sans";
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+  src: url("./woff2/BowntSans-BoldItalic.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Bownt Mono";
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src: url("./woff2/BowntMono-Regular.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Bownt Mono";
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+  src: url("./woff2/BowntMono-Medium.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Bownt Mono";
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+  src: url("./woff2/BowntMono-SemiBold.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Bownt Mono";
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  src: url("./woff2/BowntMono-Bold.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Bownt Mono";
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+  src: url("./woff2/BowntMono-Italic.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Bownt Mono";
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+  src: url("./woff2/BowntMono-MediumItalic.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Bownt Mono";
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+  src: url("./woff2/BowntMono-SemiBoldItalic.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Bownt Mono";
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+  src: url("./woff2/BowntMono-BoldItalic.woff2") format("woff2");
+}
