@@ -1,0 +1,50 @@
+/* Only the weights the components use. Apps can import font/bownt.css instead. */
+@font-face { font-family: "Bownt Sans"; font-weight: 400; font-display: swap; src: url("../../font/woff2/BowntSans-Regular.woff2") format("woff2"); }
+@font-face { font-family: "Bownt Sans"; font-weight: 500; font-display: swap; src: url("../../font/woff2/BowntSans-Medium.woff2") format("woff2"); }
+@font-face { font-family: "Bownt Sans"; font-weight: 600; font-display: swap; src: url("../../font/woff2/BowntSans-SemiBold.woff2") format("woff2"); }
+@font-face { font-family: "Bownt Mono"; font-weight: 400; font-display: swap; src: url("../../font/woff2/BowntMono-Regular.woff2") format("woff2"); }
+@font-face { font-family: "Bownt Mono"; font-weight: 500; font-display: swap; src: url("../../font/woff2/BowntMono-Medium.woff2") format("woff2"); }
+@font-face { font-family: "Bownt Mono"; font-weight: 600; font-display: swap; src: url("../../font/woff2/BowntMono-SemiBold.woff2") format("woff2"); }
+
+body { margin: 0; background: var(--aui-canvas); color: var(--aui-ink); font: 14px/21px var(--aui-font); -webkit-font-smoothing: antialiased; overflow-x: clip; }
+html { scroll-padding-top: 60px; }
+.wrap { max-width: 1240px; margin: 0 auto; padding: 0 20px; }
+.top { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; padding-top: 28px; padding-bottom: 20px; }
+.top h1 { margin: 0; font-size: 34px; font-weight: 600; line-height: 1.1; text-wrap: balance; }
+.top p { max-width: 60ch; margin: 6px 0 0; color: var(--aui-muted); }
+
+/* Example session */
+.harness { container: harness / inline-size; }
+.app { display: grid; grid-template-columns: 216px minmax(0, 1fr) 304px; height: min(800px, 92vh); min-height: 560px; overflow: hidden; border-radius: 14px; background: var(--aui-canvas); box-shadow: var(--aui-shadow-popover); }
+.app > aside { min-width: 0; overflow-y: auto; padding: 12px; scrollbar-width: thin; }
+.app > aside:first-child { border-right: 1px solid var(--aui-border); }
+.app > aside:last-child { display: grid; align-content: start; gap: 12px; border-left: 1px solid var(--aui-border); }
+.chat { display: flex; flex-direction: column; min-width: 0; min-height: 0; }
+.chat__log { flex: 1; min-height: 0; overflow-y: auto; padding: 20px 20px 12px; scrollbar-width: thin; }
+.stack { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; }
+.stack[hidden] { display: none; }
+.chat .stack { max-width: 660px; margin: 0 auto; }
+.chat__field { padding: 0 20px 16px; }
+.chat__field > * { max-width: 660px; margin: 0 auto; }
+@container harness (max-width: 1040px) { .app { grid-template-columns: 200px minmax(0, 1fr); } .app > aside:last-child { display: none; } }
+@container harness (max-width: 700px) {
+  .app { grid-template-columns: minmax(0, 1fr); } .app > aside:first-child { display: none; }
+  .chat__log { padding: 14px 12px; } .chat__field { padding: 0 12px 12px; }
+}
+
+/* Components */
+.jump { position: sticky; z-index: 40; top: 0; margin-top: 40px; border-bottom: 1px solid var(--aui-border); background: var(--aui-canvas); }
+.jump .wrap { display: flex; gap: 4px; overflow-x: auto; scrollbar-width: none; }
+.jump a { flex: none; padding: 12px 10px; color: var(--aui-muted); font-size: 13px; font-weight: 500; text-decoration: none; }
+.jump a:first-child { margin-left: -10px; }
+.jump a:hover { color: var(--aui-ink); }
+.jump a:focus-visible { outline: 2px solid var(--aui-focus); outline-offset: -4px; }
+.group { padding: 36px 0 8px; }
+.group > h2 { margin: 0 0 18px; font-size: 22px; font-weight: 600; line-height: 1.2; }
+.grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 32px; align-items: start; }
+.demo[data-wide] { grid-column: 1 / -1; }
+.demo > h3 { margin: 0; font-size: 14px; font-weight: 600; line-height: 21px; }
+.demo > p { max-width: 62ch; margin: 0 0 10px; color: var(--aui-muted); font-size: 13px; line-height: 19px; }
+.demo .row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.end { padding: 40px 0 48px; color: var(--aui-tertiary); font-size: 13px; }
+@media (max-width: 760px) { .grid { grid-template-columns: minmax(0, 1fr); } .top h1 { font-size: 28px; } .wrap { padding: 0 16px; } }
