@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bownt UI</title>
+<meta name="claude:search" content="Preview of Bownt UI, a React component library for AI coding tools. Shows a working example session with a sidebar, chat thread, approval card and changed files, then every component on its own: tool calls, diffs, terminal output, plans, questions, context meter and prompt field. Light and dark, small text, white cards with hairline edges.">
+<script>
+  // The components follow data-theme. When the host sets none, use the system setting.
+  { const root = document.documentElement, dark = matchMedia("(prefers-color-scheme: dark)");
+    if (!root.dataset.theme) root.dataset.theme = dark.matches ? "dark" : "light"; }
+</script>
+</head>
+<body>
+<div id="root"></div>
+<script type="module" src="./main.tsx"></script>
+</body>
+</html>

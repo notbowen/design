@@ -1,0 +1,221 @@
+/*
+ * Bownt UI: tokens and shared base styles. Import this file once.
+ *
+ * The --aui-* names are affectUI's theming tokens, so affectUI's own components
+ * pick up this theme when they are used next to these. Tokens marked "extra" are ours.
+ * Dark mode follows a .dark class or data-theme="dark" on any ancestor.
+ */
+:root {
+  color-scheme: light;
+
+  --aui-font: "Bownt Sans", "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --aui-font-mono: "Bownt Mono", "JetBrains Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+
+  --aui-radius-sm: 5px;
+  --aui-radius: 6px;
+  --aui-radius-lg: 10px;
+  --aui-ease: cubic-bezier(0.22, 1, 0.36, 1);
+
+  --aui-canvas: #fafafa; /* extra: the page behind cards */
+  --aui-surface: #ffffff;
+  --aui-overlay: #ffffff;
+  --aui-code: #fafafa; /* extra: wells for code and terminal output */
+  --aui-subtle: rgba(0, 0, 0, 0.045);
+  --aui-bubble: #f0f0f0; /* extra: the user's messages */
+
+  --aui-ink: rgba(0, 0, 0, 0.88);
+  --aui-muted: rgba(0, 0, 0, 0.63);
+  --aui-tertiary: rgba(0, 0, 0, 0.56); /* extra: times, counts, icons */
+  --aui-placeholder: rgba(0, 0, 0, 0.45);
+  --aui-border: rgba(0, 0, 0, 0.07);
+  --aui-border-strong: rgba(0, 0, 0, 0.14);
+
+  --aui-primary: rgba(0, 0, 0, 0.88);
+  --aui-primary-hover: rgba(0, 0, 0, 0.78); /* extra */
+  --aui-on-primary: #fcfcfc;
+  --aui-focus: rgba(0, 96, 226, 0.7);
+
+  --aui-info: #0062b8;
+  --aui-info-soft: #008ff519;
+  --aui-success: #1b7a46;
+  --aui-success-soft: #00a43319;
+  --aui-warning: #a35400;
+  --aui-warning-soft: #ff9c0029;
+  --aui-danger: #c4320a;
+  --aui-danger-soft: #f52b0014;
+
+  --aui-blue: #3b82db;
+  --aui-green: #2f9e62;
+  --aui-amber: #e0a400;
+  --aui-orange: #e6730e;
+  --aui-red: #e5484d;
+  --aui-pink: #d6409f;
+  --aui-purple: #8e4ec6;
+  --aui-teal: #12a594;
+  --aui-cyan: #0797b9;
+
+  /* extra: syntax colors */
+  --aui-syn-comment: rgba(0, 0, 0, 0.54);
+  --aui-syn-string: #0b7568;
+  --aui-syn-keyword: #8a35d6;
+  --aui-syn-number: #a35400;
+  --aui-syn-function: #1f63c9;
+
+  /* extra: diff backgrounds */
+  --aui-add: rgba(47, 158, 98, 0.09);
+  --aui-add-strong: rgba(47, 158, 98, 0.24);
+  --aui-del: rgba(229, 72, 77, 0.08);
+  --aui-del-strong: rgba(229, 72, 77, 0.2);
+
+  --aui-shine: rgba(255, 255, 255, 0.85); /* extra: the light that sweeps over working labels */
+  --aui-shadow-card: 0 0 0 0.5px rgba(0, 0, 0, 0.08), 0 1px 1px -1px rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --aui-shadow-hover: 0 0 0 0.5px rgba(0, 0, 0, 0.14), 0 1px 1px -1px rgba(0, 0, 0, 0.12), 0 1px 3px 0 rgba(0, 0, 0, 0.08); /* extra */
+  --aui-shadow-popover: 0 0 0 0.5px rgba(0, 0, 0, 0.1), 0 4px 10px -2px rgba(0, 0, 0, 0.08), 0 14px 32px -8px rgba(0, 0, 0, 0.14);
+}
+
+.dark,
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --aui-canvas: #161618;
+  --aui-surface: #1c1c1e;
+  --aui-overlay: #232326;
+  --aui-code: #212123;
+  --aui-subtle: rgba(255, 255, 255, 0.06);
+  --aui-bubble: #29292c;
+
+  --aui-ink: rgba(255, 255, 255, 0.9);
+  --aui-muted: rgba(255, 255, 255, 0.64);
+  --aui-tertiary: rgba(255, 255, 255, 0.52);
+  --aui-placeholder: rgba(255, 255, 255, 0.4);
+  --aui-border: rgba(255, 255, 255, 0.08);
+  --aui-border-strong: rgba(255, 255, 255, 0.18);
+
+  --aui-primary: rgba(255, 255, 255, 0.9);
+  --aui-primary-hover: rgba(255, 255, 255, 0.8);
+  --aui-on-primary: #161618;
+  --aui-focus: rgba(77, 141, 255, 0.8);
+
+  --aui-info: #70b8ff;
+  --aui-info-soft: #0077ff3a;
+  --aui-success: #5fc88a;
+  --aui-success-soft: #00f04a1f;
+  --aui-warning: #ffb35c;
+  --aui-warning-soft: #fb6a0025;
+  --aui-danger: #ff8a7a;
+  --aui-danger-soft: #ff352322;
+
+  --aui-blue: #4f9dfe;
+  --aui-green: #4cb87a;
+  --aui-amber: #e6c24d;
+  --aui-orange: #f28a2e;
+  --aui-red: #ff6b5f;
+  --aui-pink: #e570b8;
+  --aui-purple: #b98af0;
+  --aui-teal: #4fc3b4;
+  --aui-cyan: #5cc6ee;
+
+  --aui-syn-comment: rgba(255, 255, 255, 0.48);
+  --aui-syn-string: #4fc3b4;
+  --aui-syn-keyword: #cfaef5;
+  --aui-syn-number: #f2a15c;
+  --aui-syn-function: #7cb4ff;
+
+  --aui-add: rgba(76, 184, 122, 0.12);
+  --aui-add-strong: rgba(76, 184, 122, 0.32);
+  --aui-del: rgba(255, 107, 95, 0.12);
+  --aui-del-strong: rgba(255, 107, 95, 0.32);
+
+  --aui-shine: #ffffff;
+  --aui-shadow-card: 0 0 0 0.5px rgba(255, 255, 255, 0.12), 0 1px 2px 0 rgba(0, 0, 0, 0.4);
+  --aui-shadow-hover: 0 0 0 0.5px rgba(255, 255, 255, 0.22), 0 1px 2px 0 rgba(0, 0, 0, 0.4);
+  --aui-shadow-popover: 0 0 0 0.5px rgba(255, 255, 255, 0.14), 0 14px 32px -8px rgba(0, 0, 0, 0.6);
+}
+
+/* Every component root carries .bui. Everything here uses :where(), so component rules always win,
+   whichever stylesheet the browser sees first. */
+:where(.bui) {
+  box-sizing: border-box;
+  min-width: 0;
+  color: var(--aui-ink);
+  font-family: var(--aui-font);
+  font-size: 13px;
+  line-height: 20px;
+  -webkit-font-smoothing: antialiased;
+}
+:where(.bui *),
+:where(.bui *)::before,
+:where(.bui *)::after { box-sizing: border-box; }
+:where(.bui) :where(p, ul, ol, pre, h3) { margin: 0; padding: 0; }
+:where(.bui) :where(ul, ol) { list-style: none; }
+:where(.bui) :where(code, pre) { font-family: var(--aui-font-mono); font-size: 12px; }
+:where(.bui svg) { display: block; flex: none; }
+:where(.bui button, button.bui) {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: start;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+:where(.bui) :focus-visible,
+:where(.bui):focus-visible { outline: 2px solid var(--aui-focus); outline-offset: 2px; }
+
+:where(.bui-card) { border-radius: var(--aui-radius-lg); background: var(--aui-surface); box-shadow: var(--aui-shadow-card); }
+:where(.bui-num) { color: var(--aui-tertiary); font-size: 12px; white-space: nowrap; }
+:where(.bui-num[data-live] > span) { font-variant-numeric: tabular-nums; }
+:where(.bui-clip) { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+:where(.bui-add) { color: var(--aui-success); }
+:where(.bui-del) { color: var(--aui-danger); }
+.bui-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* Path: the folder shortens first, the file name stays readable */
+:where(.bui-path) { display: inline-flex; min-width: 0; max-width: 100%; font-family: var(--aui-font-mono); font-size: 12px; white-space: nowrap; }
+.bui-path > span:first-child { overflow: hidden; color: var(--aui-tertiary); text-overflow: ellipsis; }
+.bui-path > span:last-child { flex: 0 1 auto; min-width: 4ch; overflow: hidden; text-overflow: ellipsis; }
+
+/* Fold: grows from 0fr to 1fr, so the height animates without measuring */
+:where(.bui-fold) { display: grid; grid-template-rows: 0fr; opacity: 0; transition: grid-template-rows 380ms var(--aui-ease), opacity 240ms ease; }
+.bui-fold[data-open] { grid-template-rows: 1fr; opacity: 1; }
+/* Room for the hairlines and focus rings of cards inside */
+.bui-fold > div { min-width: 0; min-height: 0; margin: 0 -4px; padding: 0 4px; overflow: hidden; }
+:where(.bui-chevron) { color: var(--aui-tertiary); transition: transform 360ms var(--aui-ease); }
+[aria-expanded="true"] > .bui-chevron { transform: rotate(180deg); }
+
+/* Shimmer: a light sweeps over a label while the agent works */
+:where(.bui-shimmer) { position: relative; }
+.bui-shimmer::after {
+  content: attr(data-text);
+  content: attr(data-text) / "";
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  color: transparent;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  background: linear-gradient(90deg, transparent 38%, var(--aui-shine) 50%, transparent 62%) 100% 0 / 300% 100% no-repeat;
+  -webkit-background-clip: text;
+  background-clip: text;
+  animation: bui-sweep 1.8s linear infinite;
+  pointer-events: none;
+}
+
+:where(.bui-spin) { color: var(--aui-blue); animation: bui-spin 800ms linear infinite; }
+:where(.bui-in) { animation: bui-in 360ms var(--aui-ease) backwards; }
+
+@keyframes bui-spin { to { transform: rotate(1turn); } }
+@keyframes bui-sweep { from { background-position: 100% 0; } to { background-position: 0% 0; } }
+@keyframes bui-in { from { opacity: 0; transform: translateY(3px); filter: blur(2px); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .bui, .bui *, .bui *::before, .bui *::after {
+    animation-duration: 1ms !important;
+    animation-delay: 0ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 1ms !important;
+  }
+  .bui-shimmer::after { display: none; }
+}
